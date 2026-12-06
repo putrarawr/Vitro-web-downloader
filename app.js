@@ -4,8 +4,53 @@
   // Jika ingin mengarahkan unduhan ke link eksternal (misal MediaFire), cukup ganti field `downloadUrl` di rilis terkait.
   const RELEASES = [
     {
-      version: "1.0.1",
+      version: "1.0.2",
       tag: "Terbaru",
+      date: "6 Des 2026",
+      size: "5.1 MB",
+      minOs: "Android 10+",
+      commit: "f6a71aa",
+      downloadUrl: "./releases/Vitro-v1.0.2.apk",
+      fileName: "Vitro-v1.0.2.apk",
+      sha256: "dc2d2c528ff1d8539630ada679f0c5b97e98a9027d565f4262da032a967d2550",
+      summary:
+        "Isolasi proses login untuk perangkat Android 10 / RAM 3 GB (termasuk OPPO A15), sinkronisasi riwayat YouTube penuh hingga 1.000 video, halaman Riwayat Penuh terpisah, dan Backup & Import 1 klik.",
+      changes: [
+        {
+          kind: "fix",
+          label: "Perbaikan",
+          text: "Memindahkan login YouTube ke proses terisolasi (:login) dengan Safe Mode serta mematikan perekaman offscreen GraphicsLayer pada Android 10 dan 11 agar login tidak menyebabkan crash berulang di perangkat seperti OPPO A15 / ColorOS.",
+        },
+        {
+          kind: "fix",
+          label: "Perbaikan",
+          text: "Menambahkan VitroCrashGuard untuk pemulihan otomatis jika terjadi crash saat pembukaan aplikasi sekaligus tombol Salin Log sekali ketuk.",
+        },
+        {
+          kind: "fix",
+          label: "Perbaikan",
+          text: "Memperbaiki sinkronisasi akun YouTube agar menarik riwayat tontonan penuh hingga 25 halaman (~1.000 video) lengkap dengan dukungan renderer modern (lockupViewModel, Shorts) dan progres tontonan.",
+        },
+        {
+          kind: "feature",
+          label: "Fitur Baru",
+          text: "Pratinjau riwayat ringkas (5 video terbaru) di tab Profile dengan halaman Riwayat Penuh terpisah yang dilengkapi pencarian langsung, filter (In Progress, Videos, Shorts), dan hapus per video.",
+        },
+        {
+          kind: "feature",
+          label: "Fitur Baru",
+          text: "Manajer Backup & Import 1 klik dari Profile dan Pengaturan: simpan langsung ke Downloads/Vitro, bagikan file lewat Share Sheet, tempel dari clipboard, serta deteksi otomatis Vitro JSON (termasuk Custom Playlists), Google Takeout CSV/JSON, dan NewPipe JSON.",
+        },
+        {
+          kind: "optimization",
+          label: "Optimasi",
+          text: "Inisialisasi lazy untuk ExoPlayer Shorts sehingga pemakaian RAM saat aplikasi dibuka jauh lebih hemat pada perangkat RAM 3 GB.",
+        },
+      ],
+    },
+    {
+      version: "1.0.1",
+      tag: null,
       date: "6 Des 2026",
       size: "5.1 MB",
       minOs: "Android 10+",
