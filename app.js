@@ -4,8 +4,43 @@
   // Jika ingin mengarahkan unduhan ke link eksternal (misal MediaFire), cukup ganti field `downloadUrl` di rilis terkait.
   const RELEASES = [
     {
-      version: "1.0.2",
+      version: "1.0.3",
       tag: "Terbaru",
+      date: "6 Des 2026",
+      size: "5.2 MB",
+      minOs: "Android 10+",
+      commit: "0000ba1",
+      downloadUrl: "./releases/Vitro-v1.0.3.apk",
+      fileName: "Vitro-v1.0.3.apk",
+      sha256: "9ab55137bfe819f49b01faf464b44490f9149253695993829e8957566cc7f99c",
+      summary:
+        "Fitur In-App Update otomatis dengan pemberitahuan pembaruan, dock bawah responsif untuk semua ukuran layar HP, serta perbaikan menyeluruh bug buffering dan lag saat memutar video.",
+      changes: [
+        {
+          kind: "feature",
+          label: "Fitur Baru",
+          text: "In-App Update bawaan: cek pembaruan otomatis saat aplikasi dibuka (plus menu Cek Pembaruan di Pengaturan), notifikasi Android saat rilis baru tersedia, unduh APK di dalam aplikasi dengan progress bar, verifikasi SHA-256 otomatis, dan langsung pasang tanpa buka browser.",
+        },
+        {
+          kind: "fix",
+          label: "Perbaikan",
+          text: "Perombakan bilah navigasi dock bawah agar responsif di layar sempit (320dp hingga 360dp seperti OPPO A15), layar lebar/tablet (batas lebar maksimal 460dp), serta aman dari teks terpotong saat skala font sistem diperbesar.",
+        },
+        {
+          kind: "fix",
+          label: "Perbaikan",
+          text: "Mengatasi video sering loading dan patah-patah meski koneksi cepat dengan chunk YouTube 8 MB berbasis parameter &range=, retry otomatis saat koneksi tersendat, jalur streaming tanpa disk cache OkHttp, dan buffer ExoPlayer 25 hingga 60 detik (32 MB).",
+        },
+        {
+          kind: "optimization",
+          label: "Optimasi",
+          text: "Memprioritaskan codec hardware H.264 pada resolusi hingga 1080p di mode AUTO agar pemutaran mulus tanpa membebani CPU di HP kelas menengah dan Android 10.",
+        },
+      ],
+    },
+    {
+      version: "1.0.2",
+      tag: null,
       date: "6 Des 2026",
       size: "5.1 MB",
       minOs: "Android 10+",

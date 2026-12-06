@@ -1,0 +1,14 @@
+{
+  "versionCode": 5,
+  "versionName": "1.0.3",
+  "releasedAt": "6 Des 2026",
+  "sizeLabel": "5.2 MB",
+  "apkUrl": "https://raw.githubusercontent.com/putrarawr/Vitro-web-downloader/main/releases/Vitro-v1.0.3.apk",
+  "sha256": "9ab55137bfe819f49b01faf464b44490f9149253695993829e8957566cc7f99c",
+  "forceUpdate": false,
+  "highlights": [
+    "In-App Update otomatis dengan notifikasi pembaruan, unduh langsung di dalam aplikasi, dan verifikasi SHA-256",
+    "Bilah navigasi dock bawah responsif di semua ukuran layar HP (320dp hingga tablet) dan skala font besar",
+    "Perbaikan video lag dan buffering: chunk YouTube 8 MB (&range=), streaming bebas disk cache, buffer 32 MB, dan prioritas hardware H.264 di 1080p"
+  ]
+}
